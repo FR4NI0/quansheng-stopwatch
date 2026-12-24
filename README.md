@@ -6,7 +6,7 @@ Description: A lightweight stopwatch application for Quansheng radios, featuring
 
 **A simple stopwatch application for Quansheng radios.**
 
-ALFA STOPWATCH is a lightweight stopwatch app designed for Quansheng radios running custom firmware with Overlay App support.
+STOPWATCH is a lightweight stopwatch app designed for Quansheng radios running custom firmware with Overlay App support.
 
 ## Features
 

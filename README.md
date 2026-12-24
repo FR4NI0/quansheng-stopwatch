@@ -2,7 +2,7 @@
 Description: A lightweight stopwatch application for Quansheng radios, featuring an animated display and simple start, stop, and reset controls.
 [README.md](https://github.com/user-attachments/files/36823103/README.md)
 
-# ALFA STOPWATCH
+# STOPWATCH
 
 **A simple stopwatch application for Quansheng radios.**
 
@@ -38,7 +38,7 @@ Requires custom firmware supporting `.app` overlays (such as **F4HWN Fusion v7.0
 
 1. Download the latest `.app` release from the [Releases](../../releases) page.
 2. Transfer the `.app` file to your radio using a compatible application-loading method (e.g., UV Studio).
-3. Launch **ALFA STOPWATCH** from the radio's application menu (`F + 7`).
+3. Launch **STOPWATCH** from the radio's application menu (`F + 7`).
 
 ## Current Version
 
@@ -55,4 +55,5 @@ Source code and build files are available in this repository.
 This project is open-source under the **MIT License**.
 
 ---
-*ALFA STOPWATCH — Made for radio enthusiasts.*
+*STOPWATCH — Made for radio enthusiasts.*
+
